@@ -1,0 +1,5 @@
+python-dotenv
+langchain-community
+beautifulsoup4>=4.12.2
+langchain-openai
+faiss-cpu
