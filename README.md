@@ -16,6 +16,7 @@ A hands-on walkthrough of building a **Retrieval-Augmented Generation (RAG)** pi
 
 ## 🧱 Project Structure
 smart_document_retrieval_with_langchain
+
 ├── Smart_Document_Retriever.ipynb  
 ├── requirements.txt                 
 ├── .env                             
