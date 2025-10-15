@@ -16,14 +16,6 @@ A hands-on walkthrough of building a **Retrieval-Augmented Generation (RAG)** pi
 
 ## 🧱 Project Structure
 smart_document_retrieval_with_langchain
-├── Smart_Document_Retriever.ipynb   # Jupyter notebook with the full RAG pipeline walkthrough
-├── requirements.txt                 # Python dependencies for LangChain, FAISS, OpenAI, etc.
-├── .env                             # Environment variables (e.g., OpenAI API key) — not invoked directly in  notebook
-├── .gitignore                       # Excludes venv/, .ipynb_checkpoints/, and other unnecessary files from version control
-└── README.md                        # Project overview, setup instructions, and teaching notes
-
-## 🧱 Project Structure
-smart_document_retrieval_with_langchain
 ├── Smart_Document_Retriever.ipynb  
 ├── requirements.txt                 
 ├── .env                             
